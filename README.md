@@ -1,40 +1,34 @@
-![image](https://github.com/paulfms/projeto-refund-frontend/assets/15272145/53c27b60-9926-429d-bdb6-e1d32b8dd5b0)
+# Refund
 
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/refund-frontend/)
 
+## About
 
+Build an expense report in the browser. Add a description, choose a category, enter an amount, then remove an entry to see the item count and total change.
 
+## Screenshots across devices
 
-<h1 align="center"> Refund ↪️ </h1>
-<p align="center"> Criado no dia 17/06/2024 </p>
+![Refund · Desktop](./docs/screenshots/desktop.jpg)
 
-## ☀️ Sobre
-O Projeto Refund (Despesas) do <b>MBA Fullstack Rocketseat</b>, tem como objetivo aplicar os conhecimentos Javascript Intermediário aprendidos em aulas de forma prática.
+| Tablet | Mobile |
+| --- | --- |
+| ![Refund · Tablet](./docs/screenshots/tablet.jpg) | ![Refund · Mobile](./docs/screenshots/mobile.jpg) |
 
-Nesse projeto foi implementado a funcionalidade de Adicionar itens da despesa, Calcular e formatar os valores informados e remover o item adicionado, seguido dos conceitos de:
+## Technologies and structure
 
-- Funções
-- Objetos
-- createElement
-- querySelector
-- getElementById
-- addEventListener
-- preventDefault
-- classList
-- setAttribute
-- textContent
-- innerHTML
-- append
-- Regexr
-- Replace
-- Try Catch
+| Location | Responsibility |
+| --- | --- |
+| [`scripts.js`](./scripts.js) | Formats values in BRL and derives the total from the expense list whenever an item changes. Refreshing starts a new list. |
+| [`img`](./img) | Category icons distinguish expense types in the report. |
 
+[Original project notes and acknowledgments](https://github.com/paulfms/refund-frontend/blob/99b6ce641cce84dd37e2101b4489965691a7863f/README.md)
 
-## 🔗 Projeto em produção
+## How to test locally
 
-- Clique no Link para acessar: https://paulfms.github.io/projeto-refund-frontend/
+From the repository root, serve the files with Python 3 and open <http://localhost:8000>.
 
-## 🎉 Reconhecimento
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-Rocketseat e Sirius,
-
-Agradeço todo o cuidado que a <b> Rocketseat </b> tem em oferecer o melhor do aprendizado no desenvolvimento web e também muito obrigado ao instrutor e orientador <b> Rodrigo Gonçalves </b> por esse segundo módulo em Javascript com conteúdos ricos em conceitos e didática fantástica.
+Add two expenses of R$ 10 and R$ 20. Remove the first entry and check that one item and R$ 20 remain.
