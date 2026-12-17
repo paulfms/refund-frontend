@@ -1,6 +1,6 @@
 # Refund
 
-**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-refund-frontend/)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/refund-frontend/)
 
 ## About
 
@@ -21,7 +21,7 @@ Build an expense report in the browser. Add a description, choose a category, en
 | [`scripts.js`](./scripts.js) | Formats values in BRL and derives the total from the expense list whenever an item changes. Refreshing starts a new list. |
 | [`img`](./img) | Category icons distinguish expense types in the report. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-refund-frontend/blob/99b6ce641cce84dd37e2101b4489965691a7863f/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/refund-frontend/blob/99b6ce641cce84dd37e2101b4489965691a7863f/README.md)
 
 ## How to test locally
 

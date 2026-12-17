@@ -1,6 +1,6 @@
 # Refund
 
-[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/projeto-refund-frontend/)
+[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/refund-frontend/)
 
 ## Sobre
 
@@ -21,7 +21,7 @@ Monte uma solicitação de reembolso no navegador. Informe descrição, categori
 | [`scripts.js`](./scripts.js) | Formata valores em reais e recalcula o total a partir da lista quando um item muda. Recarregar inicia outra lista. |
 | [`img`](./img) | Os ícones de categoria distinguem os tipos de despesa no relatório. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-refund-frontend/blob/99b6ce641cce84dd37e2101b4489965691a7863f/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/refund-frontend/blob/99b6ce641cce84dd37e2101b4489965691a7863f/README.md)
 
 ## Como testar localmente
 
