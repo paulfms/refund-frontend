@@ -31,7 +31,7 @@ Nesse projeto foi implementado a funcionalidade de Adicionar itens da despesa, C
 
 ## 🔗 Projeto em produção
 
-- Clique no Link para acessar: https://paulfms.github.io/projeto-refund-frontend/
+- Clique no Link para acessar: https://paulfms.github.io/refund-frontend/
 
 ## 🎉 Reconhecimento
 
